@@ -1,0 +1,8 @@
+frame_rate: 25
+fuse_score: true
+match_thresh: 0.7
+new_track_thresh: 0.5
+track_buffer: 20
+track_high_thresh: 0.4
+track_low_thresh: 0.2
+tracker_type: bytetrack

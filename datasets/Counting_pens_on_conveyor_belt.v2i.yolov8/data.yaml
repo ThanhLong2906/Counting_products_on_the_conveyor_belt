@@ -1,0 +1,16 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+nc: 5
+names:
+- TL-08
+- PM-04
+- Pencil
+- Tl-05
+- Marker
+roboflow:
+  workspace: thanh-long-f7ttf
+  project: counting_pens_on_conveyor_belt
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/thanh-long-f7ttf/counting_pens_on_conveyor_belt/dataset/2

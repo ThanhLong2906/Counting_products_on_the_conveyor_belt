@@ -1,0 +1,8 @@
+names:
+  0: TL-08
+  1: PM-04
+  2: Pencil
+  3: Tl-05
+  4: Marker
+path: .
+train: train.txt

@@ -1,0 +1,23 @@
+#python virtual environment
+vna/
+# ignore all .pt files (model files)
+**/*.pt
+# ignore all video files in pretrained_test/video
+test/video/*
+!test/video/test.mp4
+# ignore all result videos in pretrained_test/results
+test/results/*
+# file test
+test.py
+# ignore all jpg and txt files in dataset (images and labels)
+datasets/**/*.jpg
+datasets/**/*.txt
+datasets/**/*.mp4
+
+# ignore inference_1t
+inference*
+!inference.py
+training_log.txt
+reports/
+**/*.mp4
+test/
